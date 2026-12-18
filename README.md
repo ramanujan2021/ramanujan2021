@@ -12,7 +12,7 @@ I am a Licensed Electronics Engineer with approximately 20 years
 of professional experience in electronics, telecommunications,
 and systems integration.
 
-I currently work as a Project Manager in the VoIP and
+I currently work as a Project Manager in the
 telecommunications industry.
 
 I am expanding my expertise into AI automation, intelligent
@@ -127,11 +127,9 @@ and Google Sheets integration.
 
 ## 🎯 Professional Goals
 
-- Become a professional AI automation developer and freelancer.
+- Become a professional AI automation developer.
 - Contribute to the open-source community.
 - Build reusable automation tools and workflow templates.
-- Develop AI solutions for Philippine SMEs.
-- Establish an AI automation and systems integration business.
 
 ---
 

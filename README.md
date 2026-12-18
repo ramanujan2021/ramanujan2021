@@ -1,4 +1,4 @@
-# Hi, I'm Mike Simbulan 👋
+# Hi, I'm Ramanujan 👋
 
 **Licensed Electronics Engineer | Project Manager | AI Automation**
 
